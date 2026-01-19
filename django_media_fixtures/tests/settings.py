@@ -84,3 +84,5 @@ MEDIA_FIXTURES_FILES_FINDERS = (
 MEDIA_FIXTURES_FILES_DIRS = [
     os.path.join(BASE_DIR, 'extra_media_fixtures'),
 ]
+
+DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'

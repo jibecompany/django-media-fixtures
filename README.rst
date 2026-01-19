@@ -1,38 +1,32 @@
-|badge1| |badge2| |badge3| |badge4| |badge5|
-
-.. |badge1| image:: https://travis-ci.org/adrianoveiga/django-media-fixtures.svg?branch=master
-    :target: https://travis-ci.org/adrianoveiga/django-media-fixtures
-    :alt: Build Status
-
-.. |badge2| image:: https://coveralls.io/repos/github/adrianoveiga/django-media-fixtures/badge.svg?branch=master
-    :target: https://coveralls.io/github/adrianoveiga/django-media-fixtures?branch=master
-    :alt: Coverage
-
-.. |badge3| image:: https://img.shields.io/pypi/v/django-media-fixtures.svg
-    :target: https://pypi.org/project/django-media-fixtures/
-    :alt: PyPI Version
-
-.. |badge4| image:: https://img.shields.io/pypi/pyversions/django-media-fixtures.svg
-    :target: https://pypi.org/project/django-media-fixtures/
-    :alt: Python Versions
-
-.. |badge5| image:: https://img.shields.io/pypi/l/django-media-fixtures.svg
-    :target: https://pypi.org/project/django-media-fixtures/
-    :alt: License
-
 django-media-fixtures
 ---------------------
 
 Simple project to copy media files (intended for fixtures loads) to the file storage, pretty much as the `django.contrib.staticfiles` app does.
 
 
+Note
+----
+
+Forked from original project to add compatibility for newer python and django versions.
+
+
 Dependencies
 ------------
 
-- Python 3.5+
-- Django 1.8+
+- Python 3.10+
+- Django 5.2+
 
-**Note**: The version (v1.x.x) dropped support of Python2! If you still need Python2, please check the last version of `v0.1.x series <https://github.com/adrianoveiga/django-media-fixtures/tree/version/0.1.x>`_
+Other combinations probably supported but not tested.
+
+
+Run tests
+---------
+
+.. code-block::
+
+    pip install -r requirements_dev.txt
+    uv tool install tox --with tox-uv
+    tox
 
 
 Installation
@@ -40,7 +34,7 @@ Installation
 
 .. code-block:: python
 
-   pip install django-media-fixtures==1.0.0
+   pip install django-media-fixtures
 
 Then, add the ``django_media_fixtures`` app in your ``settings.INSTALLED_APPS``:
 
